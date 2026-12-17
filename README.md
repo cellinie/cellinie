@@ -1,6 +1,7 @@
 <h1>Hi, I'm Cellinie! 
 <h2>👨‍💻 Data Science Projects</h2>
 
+- [Time Series Modelling and Quantitative Trading Strategies] (https://github.com/cellinie.cellinie/Quantitative-Trading-Strategies)
 - [Sales and Customer Dashboards in Tableau](https://public.tableau.com/app/profile/cellinie.cellinie/viz/SalesDashboard_17181019831590/SalesDashboard?publish=yes)
 - [Clustering Stocks](https://github.com/cellinie/Clustering-Stocks)
 - [Housing Price Prediction](https://github.com/cellinie/Housing-Price-Prediction)
@@ -23,7 +24,7 @@
 
 [<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
 
-[linkedin]: https://linkedin.com/in/cellinie-tanaga-50676724a
+[linkedin]: https://linkedin.com/in/cellinie-tang-50676724a
 
 <!--
 **joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
