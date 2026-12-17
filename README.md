@@ -19,10 +19,7 @@
 
 - [April 2024 Market Recap on S&P500, Nasdaq, DJIA, and Russell 2000](https://ming20303.wixsite.com/investsync-2/blog)
 
-<h2> 🔭 Research Projects </h2>
 
-- 
-- [The Effect of Background Music on Concentration](https://github.com/cellinie/Research-on-Music-to-Concentration)
 
 <h2> 🤳 Connect with Me!</h2>
 
