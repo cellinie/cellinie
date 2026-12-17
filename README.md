@@ -3,7 +3,7 @@
 
 - [Time Series Modelling and Quantitative Trading Strategies](https://github.com/cellinie/Quantitative-Trading-Strategies)
 - [Clustering Stocks](https://github.com/cellinie/Clustering-Stocks)
-- [Econometrics Analysis of Movie Box Office Performance](https://github.com/cellinie/Econometrics-Analysis-of-Movie-Box-Office-Performance)
+- [Econometric Research: Movie Box Office Performance](https://github.com/cellinie/Econometrics-Analysis-of-Movie-Box-Office-Performance)
 - [Housing Price Prediction](https://github.com/cellinie/Housing-Price-Prediction)
 - [Pulsar Star Classification](https://github.com/cellinie/Pulsar-Star-Classification)
 - [Fashion MNIST Recognition](https://github.com/cellinie/Clothing-Image-Recognition)
@@ -21,6 +21,7 @@
 
 <h2> 🔭 Research Projects </h2>
 
+- 
 - [The Effect of Background Music on Concentration](https://github.com/cellinie/Research-on-Music-to-Concentration)
 
 <h2> 🤳 Connect with Me!</h2>
