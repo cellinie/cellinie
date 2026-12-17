@@ -2,14 +2,17 @@
 <h2>👨‍💻 Data Science Projects</h2>
 
 - [Time Series Modelling and Quantitative Trading Strategies](https://github.com/cellinie/Quantitative-Trading-Strategies)
-- [Sales and Customer Dashboards in Tableau](https://public.tableau.com/app/profile/cellinie.cellinie/viz/SalesDashboard_17181019831590/SalesDashboard?publish=yes)
 - [Clustering Stocks](https://github.com/cellinie/Clustering-Stocks)
+- [Econometrics Analysis of Movie Box Office Performance](https://github.com/cellinie/Econometrics-Analysis-of-Movie-Box-Office-Performance)
 - [Housing Price Prediction](https://github.com/cellinie/Housing-Price-Prediction)
 - [Pulsar Star Classification](https://github.com/cellinie/Pulsar-Star-Classification)
 - [Fashion MNIST Recognition](https://github.com/cellinie/Clothing-Image-Recognition)
-- [Home Mortgage Dashboard in Tableau](https://public.tableau.com/app/profile/cellinie.cellinie/viz/HomeMortgage_17188317117030/Dashboard1?publish=yes)
 
  
+<h2>👨‍💻 Data Visualization Projects</h2>
+
+- [Sales and Customer Dashboards in Tableau](https://public.tableau.com/app/profile/cellinie.cellinie/viz/SalesDashboard_17181019831590/SalesDashboard?publish=yes)
+- [Home Mortgage Dashboard in Tableau](https://public.tableau.com/app/profile/cellinie.cellinie/viz/HomeMortgage_17188317117030/Dashboard1?publish=yes)
 
 
 <h2>📺 InvestSync Market Analyst Journal</h2>
@@ -17,9 +20,7 @@
 - [April 2024 Market Recap on S&P500, Nasdaq, DJIA, and Russell 2000](https://ming20303.wixsite.com/investsync-2/blog)
 
 <h2> 🔭 Research Projects </h2>
-## 🔭 Research Projects
 
-- [Econometric Analysis of Movie Box Office Performance](https://github.com/cellinie/Econometrics-Analysis-of-Movie-Box-Office-Performance)
 - [The Effect of Background Music on Concentration](https://github.com/cellinie/Research-on-Music-to-Concentration)
 
 <h2> 🤳 Connect with me:</h2>
