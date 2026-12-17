@@ -9,7 +9,7 @@
 - [Fashion MNIST Recognition](https://github.com/cellinie/Clothing-Image-Recognition)
 
  
-<h2>👨‍💻 Data Visualization Projects</h2>
+<h2>📊 Data Visualization Projects</h2>
 
 - [Sales and Customer Dashboards in Tableau](https://public.tableau.com/app/profile/cellinie.cellinie/viz/SalesDashboard_17181019831590/SalesDashboard?publish=yes)
 - [Home Mortgage Dashboard in Tableau](https://public.tableau.com/app/profile/cellinie.cellinie/viz/HomeMortgage_17188317117030/Dashboard1?publish=yes)
@@ -23,7 +23,7 @@
 
 - [The Effect of Background Music on Concentration](https://github.com/cellinie/Research-on-Music-to-Concentration)
 
-<h2> 🤳 Connect with me:</h2>
+<h2> 🤳 Connect with Me!</h2>
 
 - LinkedIn: (https://www.linkedin.com/in/cellinie-tanaga-50676724a/)
 - Email: cellinietanaga2004@gmail.com
