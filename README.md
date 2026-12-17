@@ -1,7 +1,7 @@
 <h1>Hi, I'm Cellinie! 
 <h2>👨‍💻 Data Science Projects</h2>
 
-- [Time Series Modelling and Quantitative Trading Strategies] (https://github.com/cellinie.cellinie/Quantitative-Trading-Strategies)
+- [Time Series Modelling and Quantitative Trading Strategies](https://github.com/cellinie/Quantitative-Trading-Strategies)
 - [Sales and Customer Dashboards in Tableau](https://public.tableau.com/app/profile/cellinie.cellinie/viz/SalesDashboard_17181019831590/SalesDashboard?publish=yes)
 - [Clustering Stocks](https://github.com/cellinie/Clustering-Stocks)
 - [Housing Price Prediction](https://github.com/cellinie/Housing-Price-Prediction)
