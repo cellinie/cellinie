@@ -22,7 +22,8 @@
 
 <h2> 🤳 Connect with me:</h2>
 
-[linkedin]: [https://linkedin.com/in/cellinie-tang-50676724a](https://www.linkedin.com/in/cellinie-tanaga-50676724a/)
+[linkedin]: (https://www.linkedin.com/in/cellinie-tanaga-50676724a/)
+Email: cellinietanaga2004@gmail.com
 
 <!--
 **joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
