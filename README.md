@@ -22,7 +22,7 @@
 
 <h2> 🤳 Connect with me:</h2>
 
-[linkedin]: (https://www.linkedin.com/in/cellinie-tanaga-50676724a/)
+LinkedIn: (https://www.linkedin.com/in/cellinie-tanaga-50676724a/)
 Email: cellinietanaga2004@gmail.com
 
 <!--
